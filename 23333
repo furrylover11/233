@@ -1,0 +1,39 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    setlocale(0, "");
+
+    const int a = 5;
+    int arr[a];
+    int num = 1;
+    int counttab = 1;
+    int sizex = 4, sizey = 3;
+
+    for (int i = 0; i < a; i++) {
+        cout << "введи " << num << " число массива: " << endl;
+        num++;
+        cin >> arr[i];
+    }
+
+    for (int i = 0; i < 5; i++) {
+        int n = arr[i];
+
+        cout << "| таблица: " << counttab << endl;
+        cout << "-------------------------------------------" << endl;
+        cout << "| Число     | Пример        | Результат   |" << endl;
+        cout << "-------------------------------------------" << endl;
+        for (int x = 0; x < sizey; x++) {
+            for (int y =3; y <= sizex; y++) {
+                cout << "| " << n << "\t    | " << n << "\t  +    " << n << "\t | " << n + n << "\t | " << endl;
+                cout << "-------------------------------------------" << endl;
+            }
+        }
+
+        cout << endl;
+        counttab++;
+    }
+
+    return 0;
+}
